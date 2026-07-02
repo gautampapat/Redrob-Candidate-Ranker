@@ -1,6 +1,6 @@
 # Ignore Markdown files
 *.md
-!docs/README.md
+!README.md
 
 # Python
 __pycache__/
