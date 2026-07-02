@@ -1,0 +1,15 @@
+# Ignore Markdown files
+*.md
+
+# Python
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Ignore big data files (GitHub has a strict 100MB limit)
+data/raw/*.jsonl
+data/processed/*.npy
+data/processed/*.parquet
